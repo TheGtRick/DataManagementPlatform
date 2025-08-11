@@ -1,0 +1,31 @@
+.visualization-box-container {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    background-color: #ffffff; 
+    text-align: center; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    height: fit-content; 
+  }
+  
+  .filters-inline {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  
+  .filter-dropdown-select {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    width: auto;
+    max-width: 160px;
+    cursor: pointer;
+  }
+  

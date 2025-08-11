@@ -1,0 +1,58 @@
+import { Link } from "react-router-dom";
+import "./landing.css";
+
+export default function Landing() {
+  // Base URL for future use
+  const BASE_URL = "http://192.168.64.112";
+
+  return (
+    <div className="landing-page">
+      <header className="header">
+        <div className="logo">
+          <img src="/Images/Logo2.svg" alt="Logo" />
+        </div>
+        <p className="intro-text">
+          A platform to manage datasets, perform analytic, and integrate machine
+          learning models
+        </p>
+        {/* CTA button that routes to datasets page */}
+        <Link to="/datasets" className="btn">
+          Get Started
+        </Link>
+      </header>
+      {/* Section showcasing platform features with icons */}
+      <section className="features">
+        <div className="feature">
+          <img src="Images/Visualization.png" alt="Visualization" />
+          <p>Visualization</p>
+        </div>
+        <div className="feature">
+          <img src="Images/analysis.png" alt="Analysis" />
+          <p>Analysis</p>
+        </div>
+        <div className="feature">
+          <img src="/Images/data.png" alt="Data" />
+          <p>Data</p>
+        </div>
+      </section>
+      {/* Footer with contact and social media links */}
+      <footer className="footer">
+        <p>Contact: team@AI-datamangement-platform.com</p>
+        <div className="socials">
+          <a href="#">
+            <img src="/Images/linkedin.png" alt="LinkedIn" />
+            LinkedIn
+          </a>
+          <a href="#">
+            <img src="/Images/github (1).png" alt="GitHub" />
+            GitHub
+          </a>
+          <a href="#">
+            <img src="/Images/twitter (1).png" alt="Twitter" />
+            Twitter
+          </a>
+        </div>
+      </footer>
+    </div>
+  );
+}

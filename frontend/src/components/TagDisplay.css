@@ -1,0 +1,19 @@
+.selected-tags-container {
+    padding: 1rem;
+    margin: 1rem 0;
+    
+  }
+  
+  .selected-tags-container h3 {
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-size: 1rem;
+  }
+  
+  .selected-tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+  
+ 

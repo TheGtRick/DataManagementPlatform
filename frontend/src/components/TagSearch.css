@@ -1,0 +1,67 @@
+.tag-search-container {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  gap: 1rem;
+    
+  }
+  
+.tag-input-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0.35rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  min-height: 40px;
+  align-items: center;
+}
+  
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  width: 100%;
+}
+
+.tag {
+  background: #3182b8;
+  color: white;
+  padding: 0.25rem 0.45rem;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center; /* This is key */
+  gap: 0.3rem;
+  font-size: 16px;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-left: 0.2rem;
+  margin-right: 0.2rem;
+  line-height: 1; /* Helps vertical centering */}
+
+
+.tag button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+  
+.tag-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  min-width: 100px;
+  padding: 0.25rem;
+  font-size: 14px;
+}
+  
+.tag-input::placeholder {
+  color: #999;
+}
